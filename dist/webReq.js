@@ -1,4 +1,4 @@
-import axios, { AxiosResponse } from "axios";
+import axios from "axios";
 // axios.get('https://example.com/data')
 // .then(res =>{
 //     console.log(res.data);
@@ -6,11 +6,11 @@ import axios, { AxiosResponse } from "axios";
 const fetchData = async () => {
     try {
         const response = await axios.get("https://jsonplaceholder.typicode.com/todos/1");
-        console.log('Todo : ', response.data);
+        console.log("Todo : ", response.data);
     }
     catch (error) {
         if (axios.isAxiosError(error)) {
-            console.log('Axios Error : ', error.message);
+            console.log("Axios Error : ", error.message);
             if (error.response) {
                 console.log(error.response.status);
             }
