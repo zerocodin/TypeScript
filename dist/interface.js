@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 const cold = {
     flavor: "cold",
     price: 230,
@@ -22,4 +20,5 @@ const u = {
     name: "Ayaan",
     age: 24,
 };
+export {};
 //# sourceMappingURL=interface.js.map

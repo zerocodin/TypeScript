@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 function getThing(kind) {
     if (typeof kind === "string") {
         return `Makind ${kind} coffee`;
@@ -67,4 +65,5 @@ function brew(order) {
 }
 function isStringArray(arr) {
 }
+export {};
 //# sourceMappingURL=typeNarrowing.js.map

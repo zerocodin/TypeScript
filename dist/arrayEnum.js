@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 const coffeeFlavours = ["cold", "hot"];
 const coffeePrice = [12, 23];
 const rating = [23, 4.5];
@@ -62,4 +60,5 @@ var Sugars;
 const s = Sugars.MEDIUM;
 let t = ["coffee", 10];
 t.push("extra");
+export {};
 //# sourceMappingURL=arrayEnum.js.map

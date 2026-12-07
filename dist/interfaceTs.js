@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 function makeCoffee(order) {
     console.log(order);
 }
@@ -26,5 +24,6 @@ const cfg = {
     appName: 'Demo App',
     version: 1
 };
+export {};
 // cfg.appName = 'upgrade version'
 //# sourceMappingURL=interfaceTs.js.map

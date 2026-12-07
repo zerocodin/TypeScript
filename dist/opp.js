@@ -1,4 +1,3 @@
-"use strict";
 /*
 class Coffee{
     flavour:string;
@@ -18,7 +17,6 @@ class Coffee{
 const coldCoffee = new Coffee('HOT')
 coldCoffee.flavour = 'Cold'
 */
-Object.defineProperty(exports, "__esModule", { value: true });
 class Coffee {
     flavor = 'hot';
     secretingredients = 'red solt';
@@ -92,4 +90,5 @@ class CoffeeMaker {
         this.heater.heat;
     }
 }
+export {};
 //# sourceMappingURL=opp.js.map

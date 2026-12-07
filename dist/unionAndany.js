@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 let followers = "1M";
 let apiRequestStatus = "pending";
 apiRequestStatus = "success";
@@ -14,4 +12,5 @@ for (let order of orders) {
     }
 }
 console.log(currentOrder);
+export {};
 //# sourceMappingURL=unionAndany.js.map

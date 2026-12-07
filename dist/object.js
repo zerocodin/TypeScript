@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 const chai = {
     name: 'Hot chai',
     price: 20,
@@ -47,4 +45,5 @@ const coffeeInfo = {
     name: 'Cold coffee',
     price: 120
 };
+export {};
 //# sourceMappingURL=object.js.map

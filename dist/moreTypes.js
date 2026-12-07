@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 let response = "42";
 let numericLength = response.length;
 let bookString = '{"name":"who moved my cheese"}';
@@ -47,4 +45,5 @@ function neverReturn() {
     while (true) {
     }
 }
+export {};
 //# sourceMappingURL=moreTypes.js.map
